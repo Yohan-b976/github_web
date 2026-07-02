@@ -1,0 +1,207 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #2C2C2C;
+    text-align: center; /* centré pour header/footer */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1976D2;
+    color: #FFFFFF;
+    padding: 40px 20px 20px 20px;
+}
+
+header h1 {
+    margin: 0 0 20px 0;
+    font-size: 48px;
+}
+
+h1.h1_soul {
+    text-decoration: underline;
+}
+
+nav {
+    background-color: #808080;
+    padding: 10px 0;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 25px; /* espace entre les liens */
+}
+
+nav a:hover {
+    color: #f0f0f0;
+    text-decoration: underline; /* soulignement au survol */
+}
+
+.intro {
+    margin: 50px 20px;
+    text-align: left; /* texte aligné à gauche pour la photo */
+}
+
+.intro h2 {
+    text-align: center; /* titre centré */
+    margin-bottom: 30px; /* espace sous le titre */
+}
+
+.intro-container {
+    display: flex;
+    align-items: center; /* aligne photo et texte verticalement */
+    gap: 30px; /* espace entre photo et texte */
+    flex-wrap: wrap; /* passe sous la photo sur petits écrans */
+}
+
+.intro-photo {
+    width: 200px; /* taille de la photo */
+    height: auto;
+    border-radius: 10px;
+}
+
+.intro-text {
+    flex: 1; /* texte prend le reste de la largeur */
+    display: flex;
+    flex-direction: column; /* texte et bouton empilés verticalement */
+    justify-content: center; /* centre verticalement par rapport à la photo */
+    align-items: center; /* centre horizontalement */
+    text-align: center; /* centre le texte lui-même */
+}
+
+/* Styles généraux pour boutons */
+button, .btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #1E88E5;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    text-decoration: none; /* enlève le soulignement des <a> */
+    display: inline-block; /* permet de styler les <a> comme des boutons */
+    transition: background-color 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #0D47A1;
+}
+
+/* Variante pour bouton GitHub */
+.btn.secondary {
+    background-color: #43A047; /* vert */
+}
+
+.btn.secondary:hover {
+    background-color: #2E7D32;
+}
+
+/* Styles spécifiques pour les projets */
+.project {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 800px;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.project h2 {
+    margin-top: 0;
+    color: #1565C0;
+    text-align: center;
+}
+
+
+.project p {
+    margin: 15px 0;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center; /* centre les boutons */
+    gap: 15px; /* espace entre eux */
+    flex-wrap: wrap; /* sur petits écrans, ils passent l’un sous l’autre */
+}
+
+footer {
+    background-color: #808080; /* gris du footer conservé */
+    color: #FFFFFF;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+/* Style pour la page CV */
+.cv-embed-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cv-pdf-embed {
+    width: 100%;
+    height: 80vh; /* Hauteur adaptée à la taille de l'écran */
+    min-height: 600px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cv-download-button {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.cv-download-button .button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cv-download-button .button:hover {
+    background-color: #45a049;
+}
+
+/* Sélecteur de langue (FR/EN) - intégré discrètement dans la nav existante */
+.lang-switch {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.lang-btn {
+    background: none;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 2px 8px;
+    margin: 0 3px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.lang-btn:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.lang-btn.active {
+    background-color: #FFFFFF;
+    color: #808080;
+}

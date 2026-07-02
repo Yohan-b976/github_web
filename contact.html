@@ -3,34 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <title>Portfolio Yohan BEAUMATIN</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header>
-    <h1>Portfolio & Présentation</h1>
+    <h1 data-i18n="header.title.contact">Portfolio & Présentation</h1>
 </header>
 
 <nav>
-    <a href="index.html">Accueil</a>
-    <a href="projets.html">Projets</a>
-    <a href="cv.html">CV</a>
-    <a href="contact.html">Contacts</a>
+    <a href="index.html" data-i18n="nav.home">Accueil</a>
+    <a href="projets.html" data-i18n="nav.projects">Projets</a>
+    <a href="cv.html" data-i18n="nav.cv">CV</a>
+    <a href="contact.html" data-i18n="nav.contact">Contacts</a>
+    <span class="lang-switch">
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </span>
 </nav>
 
 <main>
   <section id="contact">
-    <h2>Me contacter</h2>
-    <p>Vous pouvez me joindre par email ou via mon profil LinkedIn :</p>
+    <h2 data-i18n="contact.title">Me contacter</h2>
+    <p data-i18n="contact.intro">Vous pouvez me joindre par email ou via mon profil LinkedIn :</p>
     <ul>
-      <li>Email : <a href="mailto:yohan.beaumatin@agroparistech.fr">yohan.beaumatin@agroparistech.fr</a></li>
-      <li>LinkedIn : <a href="https://www.linkedin.com/in/yohan-beaumatin-05a28725a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/yohan-beaumatin</a></li>
+      <li><span data-i18n="contact.email">Email</span> : <a href="mailto:yohan.beaumatin@agroparistech.fr">yohan.beaumatin@agroparistech.fr</a></li>
+      <li><span data-i18n="contact.linkedin">LinkedIn</span> : <a href="https://www.linkedin.com/in/yohan-beaumatin-05a28725a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/yohan-beaumatin</a></li>
     </ul>
   </section>
 </main>
 
-
 <footer>
-    <p>© 2025 Yohan Beaumatin – Tous droits réservés</p>
+    <p data-i18n="footer.rights">© 2025 Yohan Beaumatin – Tous droits réservés</p>
 </footer>
+
+<script src="assets/js/i18n.js"></script>
 </body>
 </html>
