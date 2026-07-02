@@ -3,94 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <title>Portfolio Yohan BEAUMATIN</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
     <header>
-        <h1>Projets</h1>
+        <h1 data-i18n="header.title.projects">Projets</h1>
     </header>
 
     <nav>
-        <a href="index.html">Accueil</a>
-        <a href="projets.html">Projets</a>
-        <a href="cv.html">CV</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="projets.html" data-i18n="nav.projects">Projets</a>
+        <a href="cv.html" data-i18n="nav.cv">CV</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <span class="lang-switch">
+            <button class="lang-btn" data-lang="fr">FR</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </span>
     </nav>
 
 <main>
     <div class="project">
-        <h2>Projet 5 : Détection de matricaires sur une parcelle à partir d'image UVA</h2>
-        <p>
-          Ce dépôt contient un pipeline complet de détection d’objets basé sur YOLOv8, appliqué à la détection de matricaires
-          (Tripleurospermum inodorum) à partir d’images.
-
-          Le projet est développé dans le cadre du fil rouge IODAA (3A) et vise à structurer de manière modulaire la préparation des images,
-          l’annotation, l’entraînement du modèle, les tests préliminaires
+        <h2 data-i18n="projects.p5.title">Projet 5 : Détection de matricaires sur une parcelle à partir d'image UVA</h2>
+        <p data-i18n="projects.p5.text">
+          Ce dépôt contient un pipeline complet de détection d'objets basé sur YOLOv8, appliqué à la détection de matricaires
+          (Tripleurospermum inodorum) à partir d'images.
         </p>
         <div class="buttons">
-            <a href="https://github.com/Yohan-b976/Matricaire_fil_rouge.git" target="_blank" class="btn secondary">🔗 Voir sur GitHub</a>
-        </div>
-    </div>
-    
-    <div class="project">
-        <h2>Projet 4 : RNA-seq Reproducibility Pipeline (Nextflow + Docker)</h2>
-        <p>
-          Ce dépôt contient un pipeline Nextflow DSL2 entièrement reproductible permettant de reproduire l'analyse RNA-seq décrite dans l'article :
-
-          Nature Communications (2020) “Intracellular Staphylococcus aureus persisters upon antibiotic exposure.”
-
-          Le pipeline suit les étapes : FASTQ → trimming → download du génome → indexation → alignement → comptage → analyse différentielle.
-        </p>
-        <div class="buttons">
-            <a href="https://github.com/Yohan-b976/rna-seq-s-aureus-persisters.git" target="_blank" class="btn secondary">🔗 Voir sur GitHub</a>
+            <a href="https://github.com/Yohan-b976/Matricaire_fil_rouge.git" target="_blank" class="btn secondary" data-i18n="btn.github">🔗 Voir sur GitHub</a>
         </div>
     </div>
 
     <div class="project">
-        <h2>Projet 3 : Projet de ML sur des bases de données Kaggles</h2>
-        <p>
-          Ce dépôt contient deux notebooks Jupyter dédiés à des projets de machine learning utilisant des jeux de données Kaggle :
-          Classification d'objets géocroiseurs de la NASA (Near-Earth Objects),
-          Prédiction des coûts d'assurance médicale.
-          Chaque projet couvre le prétraitement des données, l'entraînement de modèles, leur évaluation et la visualisation des résultats.
+        <h2 data-i18n="projects.p4.title">Projet 4 : RNA-seq Reproducibility Pipeline (Nextflow + Docker)</h2>
+        <p data-i18n="projects.p4.text">
+          Ce dépôt contient un pipeline Nextflow DSL2 entièrement reproductible permettant de reproduire l'analyse RNA-seq décrite dans l'article.
         </p>
         <div class="buttons">
-            <a href="https://github.com/Yohan-b976/ML-Project-using-Kaggle-datasets.git" target="_blank" class="btn secondary">🔗 Voir sur GitHub</a>
+            <a href="https://github.com/Yohan-b976/rna-seq-s-aureus-persisters.git" target="_blank" class="btn secondary" data-i18n="btn.github">🔗 Voir sur GitHub</a>
         </div>
     </div>
 
     <div class="project">
-        <h2>Projet 2 : Single cell Omics, traitement intégratif des données scRNA-seq et scProtéomiques</h2>
-        <p>
-          Conception de workflows pour le prétraitement la normalisation et l’exploration de données
-          transcriptomiques et protéomiques
-          Identification de signatures biologiques par intégration de données haute dimension
-          Utilisation d’outils de deep learning dont SCVI pour modéliser et analyser les données cellulaires
+        <h2 data-i18n="projects.p3.title">Projet 3 : Projet de ML sur des bases de données Kaggles</h2>
+        <p data-i18n="projects.p3.text">
+          Ce dépôt contient deux notebooks Jupyter dédiés à des projets de machine learning utilisant des jeux de données Kaggle.
         </p>
         <div class="buttons">
-            <a href="projets.html" download class="btn">Télécharger le diaporama pas disponible</a>
-            <a href="projets.html" target="_blank" class="btn secondary">🔗 Non visible sur GitHub</a>
+            <a href="https://github.com/Yohan-b976/ML-Project-using-Kaggle-datasets.git" target="_blank" class="btn secondary" data-i18n="btn.github">🔗 Voir sur GitHub</a>
         </div>
     </div>
 
     <div class="project">
-        <h2>Projet 1 : Simulation d'infection du VIH au sein d'une population de cellule</h2>
-           <p>
+        <h2 data-i18n="projects.p2.title">Projet 2 : Single cell Omics, traitement intégratif des données scRNA-seq et scProtéomiques</h2>
+        <p data-i18n="projects.p2.text">
+          Conception de workflows pour le prétraitement la normalisation et l'exploration de données transcriptomiques et protéomiques.
+        </p>
+        <div class="buttons">
+            <a href="projets.html" download class="btn" data-i18n="projects.p2.btn1">Télécharger le diaporama pas disponible</a>
+            <a href="projets.html" target="_blank" class="btn secondary" data-i18n="projects.p2.btn2">🔗 Non visible sur GitHub</a>
+        </div>
+    </div>
+
+    <div class="project">
+        <h2 data-i18n="projects.p1.title">Projet 1 : Simulation d'infection du VIH au sein d'une population de cellule</h2>
+           <p data-i18n="projects.p1.text">
                Ce projet a pour objectif de simuler les dynamiques d'infection
-               du VIH sauvage (WT) et de mutants au niveau de la protéine Gag, moins infectieux 
-               , dans une culture de cellules MT4.  
-               Il inclut également l'étude de l'impact potentiel de la transfection
-               de LysRS portant une mutation compensatoire, pouvant moduler le pouvoir
-               infectieux des mutants du VIH.<br>  
-               Le projet a été réalisé en Python et vise à produire des prédictions sur la dynamique virale
-               lorsque la mutation compensatoire influence la propagation du VIH mutant.
+               du VIH sauvage (WT) et de mutants au niveau de la protéine Gag, moins infectieux
+               , dans une culture de cellules MT4.
           </p>
         <div class="buttons">
-            <a href="Simulation_infection.pptx" download class="btn">Télécharger le diaporama</a>
+            <a href="assets/files/Simulation_infection.pptx" download class="btn" data-i18n="projects.p1.btn1">Télécharger le diaporama</a>
             <a
             href="https://github.com/Yohan-b976/HIV-spread-in-transfected-cell-cultures/tree/main/Simulation/Dossier%20final%20Marc"
-            target="_blank" class="btn secondary">🔗 Voir sur GitHub
+            target="_blank" class="btn secondary" data-i18n="btn.github">🔗 Voir sur GitHub
             </a>
         </div>
     </div>
@@ -98,8 +84,9 @@
 
 
     <footer>
-        <p>&copy; 2025 Yohan Beaumatin – Tous droits réservés</p>
+        <p data-i18n="footer.rights">&copy; 2025 Yohan Beaumatin – Tous droits réservés</p>
     </footer>
 
+<script src="assets/js/i18n.js"></script>
 </body>
 </html>

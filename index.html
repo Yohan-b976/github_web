@@ -3,37 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <title>Portfolio Yohan BEAUMATIN</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header>
-    <h1>Portfolio & Présentation</h1>
+    <h1 data-i18n="header.title">Portfolio & Présentation</h1>
 </header>
 
 <nav>
-    <a href="index.html">Accueil</a>
-    <a href="projets.html">Projets</a>
-    <a href="cv.html">CV</a>
-    <a href="contact.html">Contacts</a>
+    <a href="index.html" data-i18n="nav.home">Accueil</a>
+    <a href="projets.html" data-i18n="nav.projects">Projets</a>
+    <a href="cv.html" data-i18n="nav.cv">CV</a>
+    <a href="contact.html" data-i18n="nav.contact">Contacts</a>
+    <span class="lang-switch">
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </span>
 </nav>
 
 <main>
   <section class="intro">
         <div class="intro-container">
-         <img src="Photo_moi.jpg" alt="Photo de Yohan Beaumatin" class="intro-photo">
+         <img src="assets/img/photo_moi.jpg" alt="Photo de Yohan Beaumatin" class="intro-photo">
           <div class="intro-text">
-              <h2>Bienvenue</h2>
-              <p>Bonjour, je suis heureux que vous ayez pris le temps de consulter mon site GitHub.</p>
-              <p>Je suis étudiant en 3ᵉ année à <strong>AgroParisTech</strong> avec une spécialisation en <strong>bioinformatique</strong>.</p>
-              <p>Parcourez mes <strong>Projets</strong>, consultez mon <strong>CV</strong> et n’hésitez pas à me contacter pour échanger sur mes travaux ou collaborations.</p>
-              
+              <h2 data-i18n="index.welcome.title">Bienvenue</h2>
+              <p data-i18n="index.welcome.p1">Bonjour, je suis heureux que vous ayez pris le temps de consulter mon site GitHub.</p>
+              <p>
+                <span data-i18n="index.welcome.p2.pre">Je suis étudiant en 3ᵉ année à </span><strong data-i18n="index.welcome.p2.strong1">AgroParisTech</strong><span data-i18n="index.welcome.p2.mid"> avec une spécialisation en </span><strong data-i18n="index.welcome.p2.strong2">bioinformatique</strong><span data-i18n="index.welcome.p2.end">.</span>
+              </p>
+              <p>
+                <span data-i18n="index.welcome.p3.pre">Parcourez mes </span><strong data-i18n="index.welcome.p3.strong1">Projets</strong><span data-i18n="index.welcome.p3.mid">, consultez mon </span><strong data-i18n="index.welcome.p3.strong2">CV</strong><span data-i18n="index.welcome.p3.end"> et n'hésitez pas à me contacter pour échanger sur mes travaux ou collaborations.</span>
+              </p>
           </div>
       </div>
   </section>
 </main>
 
 <footer>
-    <p>© 2025 Yohan Beaumatin – Tous droits réservés</p>
+    <p data-i18n="footer.rights">© 2025 Yohan Beaumatin – Tous droits réservés</p>
 </footer>
+
+<script src="assets/js/i18n.js"></script>
 </body>
 </html>

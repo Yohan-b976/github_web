@@ -3,31 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <title>CV - Yohan Beaumatin</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header>
-    <h1>Mon CV</h1>
+    <h1 data-i18n="header.title.cv">Mon CV</h1>
 </header>
 <nav>
-    <a href="index.html">Accueil</a>
-    <a href="projets.html">Projets</a>
-    <a href="cv.html">CV</a>
-    <a href="contact.html">Contacts</a>
+    <a href="index.html" data-i18n="nav.home">Accueil</a>
+    <a href="projets.html" data-i18n="nav.projects">Projets</a>
+    <a href="cv.html" data-i18n="nav.cv">CV</a>
+    <a href="contact.html" data-i18n="nav.contact">Contacts</a>
+    <span class="lang-switch">
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </span>
 </nav>
 
 <main>
     <div class="cv-embed-container">
         <!-- Affichage du PDF intégré -->
         <embed
-            src="CV_francais.pdf"
+            src="assets/docs/CV_francais.pdf"
             type="application/pdf"
             class="cv-pdf-embed"
         />
 
         <!-- Bouton de téléchargement -->
         <div class="cv-download-button">
-            <a href="CV_francais.pdf" download class="button">
+            <a href="assets/docs/CV_francais.pdf" download class="button" data-i18n="cv.download">
                 Télécharger le CV (PDF)
             </a>
         </div>
@@ -35,7 +39,9 @@
 </main>
 
 <footer>
-    <p>© 2025 Yohan Beaumatin – Tous droits réservés</p>
+    <p data-i18n="footer.rights">© 2025 Yohan Beaumatin – Tous droits réservés</p>
 </footer>
+
+<script src="assets/js/i18n.js"></script>
 </body>
 </html>
