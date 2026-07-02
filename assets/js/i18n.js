@@ -114,6 +114,12 @@ const translations = {
   }
 };
 
+/* Chemins du CV selon la langue */
+const cvFiles = {
+  fr: "assets/docs/CV_francais.pdf",
+  en: "assets/docs/CV_english.pdf"
+};
+
 /* Applique la langue choisie à tous les éléments marqués data-i18n */
 function applyLanguage(lang) {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -122,6 +128,14 @@ function applyLanguage(lang) {
       el.textContent = translations[lang][key];
     }
   });
+
+  // Bascule le PDF du CV (page cv.html uniquement, si les éléments existent)
+  const cvEmbed = document.getElementById("cv-embed");
+  const cvLink = document.getElementById("cv-download-link");
+  if (cvEmbed && cvLink && cvFiles[lang]) {
+    cvEmbed.setAttribute("src", cvFiles[lang]);
+    cvLink.setAttribute("href", cvFiles[lang]);
+  }
 
   document.documentElement.setAttribute("lang", lang);
   localStorage.setItem("site-lang", lang);
